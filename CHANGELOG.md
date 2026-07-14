@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Added `.ps` alongside `.pine` as a recognized file suffix for the language config
 - Clarified that the project is a Pine Script for Zed MVP centered on language registration, vendored Tree-sitter wiring, syntax highlighting, and basic editor behavior
-- Documented the wasm build flow and the runtime source-of-truth files used by the extension
+- Removed the unnecessary Rust/WASM extension module; Zed now loads the grammar directly from `extension.toml`
 - Tightened project invariants so the manifest `rev` must point to a reachable committed vendored grammar baseline instead of assuming `HEAD~1`
 
 ### Still Not Implemented

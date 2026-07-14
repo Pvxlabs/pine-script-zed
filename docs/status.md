@@ -12,7 +12,7 @@ Implemented today:
 - Basic editor behavior from `languages/pinescript/config.toml`
 - Outline / symbols for entrypoints, functions, methods, types, and top-level variables
 - Indentation and bracket-matching queries for common Pine block structures
-- Parser, highlight, and manifest wiring tests
+- Runtime grammar wiring through the extension manifest
 
 Not implemented yet:
 
@@ -26,7 +26,6 @@ Not implemented yet:
 - `extension.toml` pins the grammar source and revision
 - `languages/pinescript/` contains the shipped language config and editor queries
 - `vendor/tree-sitter-pine/` contains the vendored grammar baseline
-- `extension.wasm` is a generated artifact, not a source-of-truth file
 
 ## Near-Term Roadmap
 

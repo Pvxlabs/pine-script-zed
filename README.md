@@ -60,22 +60,17 @@ The extension will automatically apply:
 
 ## Development
 
-Build the extension with:
+Install the repository in Zed through the command palette:
 
-```bash
-cargo build --release --target wasm32-wasip2
+- `Install Dev Extension`
+- Select this repository
 
-Install in Zed via:
-	•	Command palette → Install Dev Extension
-	•	Select this repository
-```
-⸻
+Zed loads the Pine grammar declared in `extension.toml`; this extension does
+not require an extension WASM module.
 
 License
 
-MIT. See LICENSE￼.
-
-⸻
+MIT. See LICENSE.
 
 References
 - Pine Script Docs: https://www.tradingview.com/pine-script-docs/
