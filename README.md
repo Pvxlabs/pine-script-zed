@@ -1,79 +1,117 @@
 # Pine Script for Zed
 
-Pine Script language support for Zed, targeting Pine Script v6 (with v5 compatibility).
+Pine Script language support for Zed.
 
-Provides syntax highlighting, structural outline, and basic editing support for Pine Script in Zed.
-
----
-
-## Language Support
-
-This extension targets Pine Script v6 syntax, with backward compatibility for v5.
-
-Note:
-- The underlying grammar is still evolving and may not cover all edge cases.
-- Some advanced or less common constructs may not yet be fully recognized.
-
----
-
-## Features
-
-- Syntax highlighting via Tree-sitter
-- Structural outline / symbols:
-  - `indicator(...)`
-  - `strategy(...)`
-  - `library(...)`
-  - User-defined functions
-  - `method`
-  - `type`
-  - Top-level variables
-- Basic editor intelligence:
-  - Indentation for common control structures (`if`, `for`, `while`, `switch`, etc.)
-  - Bracket and quote matching
-- Language support for `.pine` and `.ps` files
+This extension provides native support for TradingView Pine Script, including syntax highlighting, structural outline, language configuration, and basic editing features powered by Tree-sitter.
 
 ---
 
 ## Status
 
-This extension is currently an early-stage, stable MVP.
-
-### Not Yet Supported
-
-- Snippets
-- LSP features (diagnostics, completion, hover, goto-definition)
-- Advanced query coverage (folds, locals, tags)
-- AI-specific integration or tooling
+> [!NOTE]
+> This project has been merged into the official **Zed Extensions** repository.
+>
+> If you're using a recent version of Zed, simply search for **Pine Script** in the built-in Extensions panel and install it directly.
 
 ---
 
-## Usage
+## Features
 
-Open any `.pine` or `.ps` file in Zed.
+### Language Support
 
-The extension will automatically apply:
-- Pine Script syntax highlighting
+- Pine Script v6 support
+- Backward compatible with Pine Script v5
+
+### Syntax Highlighting
+
+Tree-sitter powered syntax highlighting for Pine Script source code.
+
+### Symbol Outline
+
+Supports document symbols for:
+
+- `indicator(...)`
+- `strategy(...)`
+- `library(...)`
+- User-defined functions
+- `method`
+- `type`
+- Top-level variables
+
+### Editing Support
+
+- Automatic indentation
+- Bracket matching
+- Quote matching
 - Language configuration
-- Structural outline (symbols)
+- `.pine` and `.ps` file associations
 
 ---
 
-## Development
+## Installation
 
-Install the repository in Zed through the command palette:
+### From Zed
 
-- `Install Dev Extension`
-- Select this repository
+1. Open **Extensions**
+2. Search for **Pine Script**
+3. Click **Install**
 
-Zed loads the Pine grammar declared in `extension.toml`; this extension does
-not require an extension WASM module.
+### Development
 
-License
+To use this repository directly during development:
 
-MIT. See LICENSE.
+1. Open the Command Palette
+2. Run **Install Dev Extension**
+3. Select this repository
 
-References
-- Pine Script Docs: https://www.tradingview.com/pine-script-docs/
-- Zed Extensions: https://zed.dev/docs/extensions
+The extension loads the Tree-sitter grammar declared in `extension.toml` and does **not** require an extension WASM module.
 
 ---
+
+## Current Status
+
+This extension is considered a stable MVP.
+
+The grammar aims to support Pine Script v6 while continuing to improve alongside future language updates.
+
+Current limitations include:
+
+- No Language Server (LSP)
+- No diagnostics
+- No code completion
+- No hover information
+- No go-to-definition
+- No snippets
+- Partial support for advanced Tree-sitter queries (folds, locals, tags)
+
+---
+
+## Why This Project
+
+Pine Script is one of the most widely used scripting languages for technical analysis and quantitative trading.
+
+This project brings native Pine Script editing support to Zed through Tree-sitter, providing a lightweight, fast, and idiomatic editing experience while remaining fully aligned with the Zed extension architecture.
+
+---
+
+## Contributing
+
+Issues and pull requests are welcome.
+
+If you encounter incorrect parsing, highlighting issues, or unsupported Pine Script syntax, please open an issue with a minimal reproducible example.
+
+---
+
+## References
+
+- [TradingView Pine Script Documentation](https://www.tradingview.com/pine-script-docs/)
+- [Zed Extensions Documentation](https://zed.dev/docs/extensions)
+- [Tree-sitter](https://tree-sitter.github.io/tree-sitter/)
+
+---
+
+## License
+
+Licensed under the MIT License.
+
+See [LICENSE](LICENSE) for details.
