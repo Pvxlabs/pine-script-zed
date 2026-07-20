@@ -1,4 +1,4 @@
-id = "pinescript"
+id = "pine-script"
 name = "Pine Script"
 description = "Pine Script language support for Zed (v6-first, with v5 compatibility), including syntax highlighting and basic editor intelligence"
 version = "0.1.0"
