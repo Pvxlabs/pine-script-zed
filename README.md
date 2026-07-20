@@ -4,6 +4,8 @@ Pine Script language support for Zed.
 
 This extension provides native support for TradingView Pine Script, including syntax highlighting, structural outline, language configuration, and basic editing features powered by Tree-sitter.
 
+![Pine Script for Zed](assets/screenshot.png)
+
 ---
 
 ## Status
