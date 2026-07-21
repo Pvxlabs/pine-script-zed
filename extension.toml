@@ -1,10 +1,17 @@
 id = "pine-script"
 name = "Pine Script"
 description = "Pine Script language support for Zed (v6-first, with v5 compatibility), including syntax highlighting and basic editor intelligence"
-version = "0.1.0"
+version = "0.2.0"
 schema_version = 1
 authors = ["tinzleung <tinzlive@gmail.com>"]
 repository = "https://github.com/Pvxlabs/pine-script-zed.git"
+
+# Language server: `pine-lsp` (diagnostics, hover docs, completions). The server
+# lives in its own repo (MIT) and is fetched from its GitHub Releases at runtime
+# for the user's platform, with a PATH fallback — nothing is bundled here.
+[language_servers.pine-lsp]
+name = "Pine LSP"
+languages = ["Pine Script"]
 
 # Runtime grammar source of truth: the vendored baseline in `vendor/tree-sitter-pine`.
 # Keep `rev` pinned to a committed ancestor that contains that vendored grammar.
